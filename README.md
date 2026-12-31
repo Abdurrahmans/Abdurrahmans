@@ -226,19 +226,66 @@ Manages students, teachers, classes, attendance, exams and results, with role-ba
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🐄 Cattle Farming
+Odoo-based management system for cattle farm operations. 🔒 *Private repository*
+
+![Odoo](https://img.shields.io/badge/-Odoo-714B67?style=flat-square&logo=odoo&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![OWL](https://img.shields.io/badge/-OWL_/_JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+</td>
+<td width="50%" valign="top">
+
+### ⛽ Fuel Management
+Odoo-based system for managing fuel operations and records. 🔒 *Private repository*
+
+![Odoo](https://img.shields.io/badge/-Odoo-714B67?style=flat-square&logo=odoo&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![OWL](https://img.shields.io/badge/-OWL_/_JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏥 Odoo HMS
+Hospital management system built on Odoo. 🔒 *Private repository*
+
+![Odoo](https://img.shields.io/badge/-Odoo-714B67?style=flat-square&logo=odoo&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![OWL](https://img.shields.io/badge/-OWL_/_JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+</td>
+<td width="50%" valign="top">
+
+### 🩺 Rogi Shohay API
+Backend API for a patient support service (*rogi shohay* means "patient help" in Bangla). 🔒 *Private repository*
+
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 💊 MediShop
+Online medicine shop application with a FastAPI backend. 🔒 *Private repository*
+
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+
+</td>
+</tr>
 </table>
-
-### 🔒 Recent Private Projects
-
-The source code is private. I am happy to discuss any of these on request.
-
-| Project | Description | Built with |
-| --- | --- | --- |
-| 🐄 **Cattle Farming** | Management system for cattle farm operations | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-| ⛽ **Fuel Management** | System for managing fuel operations and records | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-| 🏥 **Odoo HMS** | Hospital management system built on Odoo | ![Odoo](https://img.shields.io/badge/-Odoo-714B67?style=flat-square&logo=odoo&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-| 🩺 **Rogi Shohay API** | Backend API for a patient support service (*rogi shohay* means "patient help" in Bangla) | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-| 💊 **MediShop** | Online medicine shop application | — |
 
 <p align="center">
   <a href="https://github.com/Abdurrahmans?tab=repositories"><img src="https://img.shields.io/badge/Explore_All_Repositories-7AA2F7?style=for-the-badge&logo=github&logoColor=white" alt="All repositories" /></a>
