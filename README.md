@@ -228,6 +228,18 @@ Manages students, teachers, classes, attendance, exams and results, with role-ba
 </tr>
 </table>
 
+### 🔒 Recent Private Projects
+
+The source code is private. I am happy to discuss any of these on request.
+
+| Project | Description | Built with |
+| --- | --- | --- |
+| 🐄 **Cattle Farming** | Management system for cattle farm operations | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| ⛽ **Fuel Management** | System for managing fuel operations and records | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| 🏥 **Odoo HMS** | Hospital management system built on Odoo | ![Odoo](https://img.shields.io/badge/-Odoo-714B67?style=flat-square&logo=odoo&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| 🩺 **Rogi Shohay API** | Backend API for a patient support service (*rogi shohay* means "patient help" in Bangla) | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| 💊 **MediShop** | Online medicine shop application | — |
+
 <p align="center">
   <a href="https://github.com/Abdurrahmans?tab=repositories"><img src="https://img.shields.io/badge/Explore_All_Repositories-7AA2F7?style=for-the-badge&logo=github&logoColor=white" alt="All repositories" /></a>
 </p>
